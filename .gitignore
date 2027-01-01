@@ -1,0 +1,13 @@
+# Original dataset files
+/data/raw/
+
+# Processed data exports
+/data/processed/
+
+# Temporary files
+*.tmp
+*.log
+
+# Personal and sensitive files
+.env
+*.bak
