@@ -44,6 +44,14 @@ Explores yearly and monthly sales trends, category revenue, item quantities and 
 
 Combines customer retention, payment analysis, delivery performance and customer review insights.
 
+## Download Power BI Dashboard
+
+The interactive Power BI report contains three pages covering executive performance, sales and product analysis, and customer behaviour and satisfaction.
+
+[**Download the Power BI Dashboard (.pbix)**](https://github.com/spdarshanoff/olist-ecommerce-sales-customer-retention/releases/download/v1.0.0/Ecommerce_Sales_Customer_Retention_Dashboard.pbix)
+
+[View all releases](https://github.com/spdarshanoff/olist-ecommerce-sales-customer-retention/releases)
+
 ## Dataset
 
 The project uses the public **Brazilian E-Commerce Public Dataset by Olist**, obtained from Kaggle:
