@@ -203,30 +203,26 @@ The Power BI report uses 18 main measures, organised into these areas:
 
 ## Repository Structure
 
-```text
-Ecommerce_Sales_Analytics/
+olist-ecommerce-sales-customer-retention/
+│
 ├── .gitignore
 ├── README.md
-├── data/
-│   └── raw/                         # Source CSVs kept locally; not tracked by Git
+├── SQL/
+│   ├── 01_Database_Setup_and_Staging_Import.sql
+│   ├── 02_Data_Quality_Assessment.sql
+│   ├── 03_Data_Cleaning_and_Data_Modeling.sql
+│   └── 04_SQL_Business_Analysis_and_Final_Validation.sql
+│
 ├── docs/
 │   ├── 01_Project_Overview.md
 │   ├── 02_Data_Dictionary.md
 │   ├── 03_Data_Cleaning_and_Methodology.md
 │   └── 04_Business_Insights_and_Recommendations.md
-├── PowerBI/
-│   └── [Power BI .pbix report]
-├── screenshots/
-│   ├── 01_Executive_Overview.png
-│   ├── 02_Sales_Product_Analysis.png
-│   └── 03_Customer_Behaviour_Satisfaction.png
-└── SQL/
-    ├── 01_Database_Setup_and_Staging_Import.sql
-    ├── 02_Data_Quality_Assessment.sql
-    ├── 03_Data_Cleaning_and_Data_Modeling.sql
-    └── 04_SQL_Business_Analysis_and_Final_Validation.sql
-```
-
+│
+└── screenshots/
+    ├── 01_Executive_Overview.png
+    ├── 02_Sales_Product_Analysis.png
+    └── 03_Customer_Behaviour_Satisfaction.png
 ## SQL Scripts
 
 The SQL workflow is organised into four files:
@@ -248,7 +244,10 @@ The scripts document the workflow used in this project. To reproduce it in a sep
 4. Open the first SQL script and update each `LOAD DATA LOCAL INFILE` path to match the local CSV file locations. Enable `local_infile` where required by the MySQL configuration.
 5. On a fresh database, execute the four SQL scripts in numerical order using MySQL Workbench: `01`, `02`, `03`, then `04`.
 6. Connect Power BI Desktop to the resulting `olist_ecommerce` database and import the clean tables.
-7. Open the Power BI `.pbix` report in the `PowerBI/` folder. If prompted, configure the MySQL connection credentials for the local environment.
+7. Download the Power BI report from the
+   [GitHub Releases section](https://github.com/spdarshanoff/olist-ecommerce-sales-customer-retention/releases).
+   Open the downloaded .pbix file in Power BI Desktop
+   and configure the local MySQL connection if prompted.
 
 **Do not rerun the setup and table-creation scripts against an already populated database without first understanding their effects.** The scripts were used to build the existing project database; they are provided for review and reproducibility in a fresh environment.
 
